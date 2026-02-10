@@ -1,4 +1,4 @@
-This is a design sketch of how to implement a `SRRecoParticle`-to-<lower level reco obj> mapping, as described in [#23](https://github.com/DUNE/duneanaobj/issues/23).  It consists of 3 major components.
+This is a design sketch of how to implement a `SRRecoParticle`-to-<lower level reco obj> mapping, as described in [#23](https://github.com/DUNE/duneanaobj/issues/23).  It consists of 4 major components.
 
 ### Introduce base class for low-level reco objects
 
