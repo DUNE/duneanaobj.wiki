@@ -6,7 +6,7 @@ Just as in branch [feature/reco_linkage](https://github.com/DUNE/duneanaobj/tree
 However, we can also add another "back-reference" field to it so that the low-level object can point back to the `SRRecoParticle`.  This would entail:
 - Introducing a class `RecoParticleID` into `SREnums.h`, in analogy to `TrueParticleID`, containing fields:
    * the `SRInteraction` index
-   * An enum corresponding to top-level `SRRecoParticle` collections (Pandora, DLP/SPI* NE, SAND reco)
+   * An enum corresponding to top-level `SRRecoParticle` collections (Pandora, DLP/SPINE, SAND reco)
    * the `SRRecoParticle` index
 - Adding a field to the `SRRecoObjBase` that consists of a `RecoParticleID` instance
 
